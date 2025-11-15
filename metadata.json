@@ -1,0 +1,5 @@
+{
+  "name": "AI News Feed",
+  "description": "A beautifully designed news feed application that generates the latest news summaries using the Gemini API, presented in a clean, modern, and responsive interface.",
+  "requestFramePermissions": []
+}
